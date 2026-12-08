@@ -104,7 +104,7 @@
 
 ### 🧠 Fun Section: Dev Mood & Energy
 <p align="center">
-  <img src="https://media.giphy.com/media/l1J9EdzfOSgfyueLm/giphy.gif" width="400" alt="coding vibes"/>
+//
 </p>
 
 <p align="center">
